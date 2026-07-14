@@ -1,0 +1,10 @@
+[project]
+name = "monk"
+version = "0.1.0"
+description = "Convert saved Canvas quiz results pages into Anki-importable flash cards"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "lxml>=6.1.1",
+]
