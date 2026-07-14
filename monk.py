@@ -59,7 +59,7 @@ def main() -> None:
     if total_flagged:
         log.warning(f"{total_flagged} cards need manual review before studying")
     log.info(
-        'to import: Anki > File > Import, enable ',
+        'to import: Anki > File > Import, enable '
         '"Allow HTML map fields to Front, Back, Tags"'
     )
 
